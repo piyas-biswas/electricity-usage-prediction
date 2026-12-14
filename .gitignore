@@ -1,0 +1,57 @@
+# ---------- Python ----------
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Data and trained models ----------
+# The full UCI dataset is ~127 MB (GitHub rejects files over 100 MB).
+# Download it from the UCI page linked in the README.
+backend/data/household_power_consumption.*
+# Models depend on your scikit-learn version; regenerate with train_model.py.
+# To commit a model on purpose, add e.g.:  !backend/best_model.pkl
+*.pkl
+*.joblib
+
+# ---------- Secrets and signing keys ----------
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+service-account*.json
+
+# ---------- Flutter / Dart (also covered by the Flutter project's own .gitignore) ----------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/android/.gradle/
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.*
+**/ios/Pods/
+**/ios/.symlinks/
+
+# ---------- Firebase / Cloud ----------
+.firebase/
+firebase-debug.log*
+.gcloudignore.local
+
+# ---------- Logs ----------
+*.log
+
+# ---------- OS and editors ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.iml
+.vscode/
