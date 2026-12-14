@@ -7,7 +7,7 @@ A Flask API serves a machine learning model trained on more than 2 million minut
 <!-- Replace with your own screenshots or a short GIF (put files in docs/screenshots/) -->
 | Predict | Forecast | 10 Days |
 |---|---|---|
-| ![Predict](docs/screenshots/predict.png) | ![Forecast](docs/screenshots/forecast.png) | ![10 Days](docs/screenshots/outlook.png) |
+| ![Predict](docs/screenshots/predict.jpeg) | ![Forecast](docs/screenshots/forecast.jpeg) | ![10 Days](docs/screenshots/outlook.jpeg) |
 
 **Demo video:** _add link_ &nbsp;|&nbsp; **Download APK:** _add link to the GitHub release_
 
