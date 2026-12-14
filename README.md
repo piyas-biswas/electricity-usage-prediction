@@ -24,12 +24,6 @@ A Flask API serves a machine learning model trained on more than 2 million minut
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A["Flutter app<br/>devices, predict, forecast, 10 days"] -->|JSON over HTTP(S)| B["Flask API<br/>/predict_batch"]
-    B --> C[("best_model.pkl<br/>gradient boosting")]
-    D["UCI dataset<br/>2M+ readings"] -->|train_model.py| C
-```
 
 The model predicts `Global_active_power` (kW) from six inputs: voltage, three sub-meter readings, hour of day and day of week.
 
